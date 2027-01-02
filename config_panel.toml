@@ -25,3 +25,25 @@ services = [ "__APP__-search", "__APP__-db", "__APP__-web" ]
         yes = "true"
         no = "false"
         bind = "PUBLIC_PRIVATE_INSTANCE:__INSTALL_DIR__/.env"
+
+[tiles]
+name.en = "Tiles configuration"
+name.fr = "Configuration des tuiles"
+services = [ "__APP__-search", "__APP__-db", "__APP__-web" ]
+
+    [tiles.mobile]
+    name.en = "Tile providers for maps on the mobile app"
+    name.fr = "Fournisseurs de tuiles pour les cartes sur l'application mobile"
+
+        [tiles.mobile.protomaps_api_key]
+        ask.en = "Add an API key for Protomaps tile provider."
+        ask.fr = "Ajouter une clé API pour le fournisseur de tuiles Protomaps."
+        type = "string"
+        bind = "PROTOMAPS_API_KEY:/var/www/__APP__/.env"
+
+        [tiles.mobile.tile_server_url]
+        ask.en = "Add a vector tile URL template; overrides the Protomaps API entirely when set."
+        ask.fr = "Ajouter un URL d'un vecteur de tuiles ; ce paramètre écrase entièrement l'API Protomaps lorsqu'il est mis."
+        type = "string"
+        default = ""
+        bind = "TILE_SERVER_URL:/var/www/__APP__/.env"
