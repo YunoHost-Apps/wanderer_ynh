@@ -7,7 +7,7 @@ name = "Wanderer"
 description.en = "Self-hosted trail database. Save your adventures! "
 description.fr = "Base de données de trails auto-hébergée. Sauvegardez vos aventures !"
 
-version = "0.21.2~ynh3"
+version = "0.22.0~ynh1"
 
 maintainers = ["Thovi98"]
 
@@ -67,14 +67,14 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/open-wanderer/wanderer/archive/1a997b5b1a1236138203a2c15f6592ce0cafcde9.tar.gz"
-    sha256 = "25684e7ad0770ecd1384489a60e6775a39ca84f0cd9f1c24a048ba718415f064"
+    url = "https://github.com/open-wanderer/wanderer/archive/refs/tags/v0.22.0.tar.gz"
+    sha256 = "f28414b714b664cd7fbadd77a2adb3cdd6a736d7b0a798df44ca7ef9ed6c1156"
     
     autoupdate.strategy = "latest_github_release"
 
     [resources.sources.plugin_hammerhead]
-    url = "https://github.com/open-wanderer/wanderer/releases/download/v0.21.2/wanderer-plugin-hammerhead.tar.gz"
-    sha256 = "190bce13d11429ddfd99d2dfa85e862fcff85d56735d139bcb0ec699faa99dfa"
+    url = "https://github.com/open-wanderer/wanderer/releases/download/v0.22.0/wanderer-plugin-hammerhead.tar.gz"
+    sha256 = "72733d9052f522b63ace02cd1ca5fa80cfd0d1b375e3a0db3b3d8f474bc1d5a7"
 
     in_subdir = false
     
@@ -83,8 +83,8 @@ ram.runtime = "50M"
 
 
     [resources.sources.plugin_komoot]
-    url = "https://github.com/open-wanderer/wanderer/releases/download/v0.21.2/wanderer-plugin-komoot.tar.gz"
-    sha256 = "4ce259b8ec1a87d34ffaaa056ee32e03b6cfcacd88d3fbf3daac640b157fdb1a"
+    url = "https://github.com/open-wanderer/wanderer/releases/download/v0.22.0/wanderer-plugin-komoot.tar.gz"
+    sha256 = "15247f04b8be563de7c7f125389778e8cb69ea0cfb7e6262132e887f034cf0d8"
 
     in_subdir = false
     
@@ -92,8 +92,8 @@ ram.runtime = "50M"
     autoupdate.asset = ".*komoot.tar.gz"
 
     [resources.sources.plugin_strava]
-    url = "https://github.com/open-wanderer/wanderer/releases/download/v0.21.2/wanderer-plugin-strava.tar.gz"
-    sha256 = "9a2950082a8b2a6c1093db66899fe90fef09e6a80ab2f339c77becb5bacfe77b"
+    url = "https://github.com/open-wanderer/wanderer/releases/download/v0.22.0/wanderer-plugin-strava.tar.gz"
+    sha256 = "d1e6fd09d10ec25ccb625cf13fcc213bc96178ff5e068f640b0991a458babaef"
 
     in_subdir = false
     
@@ -124,8 +124,8 @@ ram.runtime = "50M"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.upstream = "https://github.com/protomaps/go-pmtiles"
-    autoupdate.asset.amd64 = ".*Linux-x86_64"
-    autoupdate.asset.arm64 = ".*Linux-arm64"
+    autoupdate.asset.amd64 = ".*Linux_x86_64"
+    autoupdate.asset.arm64 = ".*Linux_arm64"
 
     [resources.system_user]
     allow_email = true

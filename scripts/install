@@ -26,6 +26,9 @@ ynh_app_setting_set --key=encrypt_key --value=$encrypt_key
 proxy_secret=$(ynh_string_random --length=32)
 ynh_app_setting_set --key=proxy_secret --value=$proxy_secret
 
+ynh_app_setting_set_default --key=protomaps_api_key --value=""
+ynh_app_setting_set_default --key=tile_server_url --value=""
+
 #=================================================
 # DOWNLOAD, CHECK AND UNPACK SOURCE
 #=================================================
